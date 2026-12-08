@@ -1,0 +1,20 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-ai",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Ai",
+  "assetsLibrary": "MeltCompsVue3AiMaterial",
+  "components": [
+    "AiPromptInput",
+    "AiPromptDock",
+    "AiSuggestion",
+    "AiModelSelect",
+    "AiMessage",
+    "AiMessageList",
+    "AiVariableInput",
+    "AiApp"
+  ],
+  "material": "7e8a9f22208fd766/material.js",
+  "hel": "7e8a9f22208fd766/hel.js",
+  "umd": "7e8a9f22208fd766/umd.js"
+}
